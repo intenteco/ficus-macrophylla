@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/ficus-macrophylla> a eco:FloraSpecimen ;
+    dct:title "Ficus macrophylla (Moreton Bay fig)" ;
+    dwc:scientificName "Ficus macrophylla" ;
+    dwc:vernacularName "Moreton Bay fig" ;
+    dwc:order "Rosales" ;
+    dwc:family "Moraceae" ;
+    eco:architecture "moreton_bay_fig" ;
+    eco:adultHeightM "25.0"^^xsd:decimal ;
+    eco:adultMassKg "22000.0"^^xsd:decimal ;
+    eco:groundContact "root_collar_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ficus-macrophylla#socket_root_collar> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ficus-macrophylla#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ficus-macrophylla#socket_fruit> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ficus-macrophylla#socket_prop> .

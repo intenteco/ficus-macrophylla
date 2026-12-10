@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      10.934547424316406,
+      26.389286041259766,
+      10.945952415466309
+    ],
+    "bounds_min": [
+      -11.014230728149414,
+      0.0,
+      -11.153533935546875
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 57.605072021484375,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.039841651916503906,
+      13.194643020629883,
+      -0.1037907600402832
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 64,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 57.605072021484375,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 191576,
+    "vertex_count": 97126,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 3707520,
+    "path": "\\\\?\\C:\\github\\eco-intent\\ficus-macrophylla\\dist\\ficus-macrophylla.10d",
+    "sha256": "4121da7b34eafd504917d815cbeba5b14d9738175c9865ee766c412d2dea58ca"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 247834,
+      "camera_distance_applied": 57.605072021484375,
+      "camera_distance_requested": 57.605072021484375,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.039841651916503906,
+        13.194643020629883,
+        -0.1037907600402832
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "4b2c935511499ccb75e4c8d963b63baad1eb9b98e992c330a3b203ae762fbbbb",
+      "width": 2048
+    },
+    {
+      "bytes": 263267,
+      "camera_distance_applied": 57.605072021484375,
+      "camera_distance_requested": 57.605072021484375,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.039841651916503906,
+        13.194643020629883,
+        -0.1037907600402832
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "a05118651acbafd0e6302fa4823fc56dfc00bcff3e8f61a84d84855a21336818",
+      "width": 2048
+    },
+    {
+      "bytes": 287906,
+      "camera_distance_applied": 57.605072021484375,
+      "camera_distance_requested": 57.605072021484375,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.039841651916503906,
+        13.194643020629883,
+        -0.1037907600402832
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "8e6de527b252b96ff9c2f0c1c6b2a2fbccaab98a99d1783a309a4a449184d89f",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-26",
+  "slug": "ficus-macrophylla",
+  "inspected_by_generator": false
+}
